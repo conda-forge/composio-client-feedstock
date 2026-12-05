@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: composio-client
-  version: "2.2.0"
+  version: "2.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/composio_client-${{ version }}.tar.gz
-  sha256: 44eef162a610249ec841a9e214a38bebcc0dd2be48122ec1d692a15db02a23b5
+  sha256: 6f3d94754778c352c9b358ecec4fdcef76e8aba1983fb2f2dfa690c35b88f4eb
 
 build:
   number: 0
